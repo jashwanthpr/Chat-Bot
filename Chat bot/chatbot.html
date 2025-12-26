@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chat UI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+}
+
+body{
+  background:#e5e7eb;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.chat-app{
+  width:360px;
+  height:620px;
+  background:#fff;
+  border-radius:20px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.2);
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+}
+
+.chat-header{
+  background:#46e553;
+  color:#fff;
+  padding:15px;
+  display:flex;
+  align-items:center;
+}
+
+.chat-header img{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  margin-right:10px;
+}
+
+.chat-header h3{
+  font-size:16px;
+}
+
+.chat-header span{
+  font-size:12px;
+  opacity:0.8;
+}
+
+.chat-body{
+  flex:1;
+  padding:15px;
+  background:#f8fafc;
+  overflow-y:auto;
+}
+
+.msg{
+  max-width:75%;
+  padding:10px 14px;
+  margin-bottom:12px;
+  border-radius:14px;
+  font-size:14px;
+  line-height:1.4;
+}
+
+.received{
+  background:#e5e7eb;
+  border-top-left-radius:0;
+}
+
+.sent{
+  background:#46e553;
+  color:#fff;
+  margin-left:auto;
+  border-top-right-radius:0;
+}
+
+.chat-input{
+  padding:12px;
+  display:flex;
+  gap:10px;
+  background:#fff;
+  border-top:1px solid #e5e7eb;
+}
+
+.chat-input input{
+  flex:1;
+  padding:10px 14px;
+  border-radius:20px;
+  border:1px solid #d1d5db;
+  outline:none;
+}
+
+.chat-input button{
+  background:#4f46e5;
+  border:none;
+  color:#fff;
+  padding:10px 16px;
+  border-radius:20px;
+  cursor:pointer;
+  font-weight:500;
+}
+
+.chat-input button:hover{
+  background:#4338ca;
+}
+</style>
+</head>
+
+<body>
+
+<div class="chat-app">
+  <div class="chat-header">
+    <img src="Men 1.jpg">
+    <div>
+      <h3>Bala</h3>
+      <span>Online</span>
+    </div>
+  </div>
+
+  <div class="chat-body">
+    <div class="msg received">Hey! How are you?</div>
+    <div class="msg sent">I'm good 😄 How about you?</div>
+    <div class="msg received">Doing great! Working on a new project.</div>
+    <div class="msg sent">Nice! Let me know if you need help.</div>
+  </div>
+
+  <div class="chat-input">
+    <input type="text" placeholder="Type a message...">
+    <button>Send</button>
+  </div>
+</div>
+
+</body>
+</html>
